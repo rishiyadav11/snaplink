@@ -1,15 +1,18 @@
-import Shorter from "./components/Shorter"
+import Shortener from './components/Shortener';
 
-const App = () => {
-  return (
-<div className='bg-emerald-500 w-screen h-screen flex justify-center items-center'>
-  <div className="w-[90%] h-[90%] border-4 border-white border-opacity-30 rounded-xl bg-white bg-opacity-30 backdrop-blur-md shadow-lg">
-    <h1 className="text-center pt-5 font-bold text-3xl text-white">SnapLink</h1>
-    <Shorter/>
-  </div>
-</div>
+const App = () => (
+  <main className="min-h-screen bg-stone-50 text-stone-900 flex flex-col">
+    <div className="w-full max-w-xl mx-auto px-6 flex-1 flex flex-col justify-center py-16">
+      <h1 className="text-4xl font-semibold tracking-tight">SnapLink</h1>
+      <p className="mt-2 mb-8 text-stone-600">Paste a long link, get a short one.</p>
+      <Shortener />
+    </div>
+    <footer className="py-6 text-center text-sm text-stone-500">
+      <a className="underline underline-offset-4 hover:text-stone-900" href="https://github.com/rishiyadav11/snaplink">
+        Source on GitHub
+      </a>
+    </footer>
+  </main>
+);
 
-  )
-}
-
-export default App
+export default App;
